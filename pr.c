@@ -1,0 +1,2 @@
+#include <stdio.h>
+void pr() { printf("Ringo\n"); }
